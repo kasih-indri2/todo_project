@@ -1,0 +1,14 @@
+<h2>🧍 Pribadi</h2>
+<ul>
+  {% for tugas in tugas_list if tugas['kategori'] == 'pribadi' %}
+    <li>{{ tugas['judul'] }}</li>
+  {% endfor %}
+</ul>
+
+<h2>🔬 Riset</h2>
+<ul>
+  {% for tugas in tugas_list if tugas['kategori'] == 'riset' %}
+    <li>{{ tugas['judul'] }}</li>
+  {% endfor %}
+</ul>
+
